@@ -1,0 +1,12 @@
+{
+  "name": "parts-inventory-management",
+  "version": "1.0.0",
+  "description": "Manufacturing parts inventory management service across plants (on-premise)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
